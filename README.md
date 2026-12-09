@@ -1,4 +1,4 @@
-<<<<<<< HEAD
+
 # CogCompass (omni-chat)
 
 Streamlit chat app for asking questions about video/audio. Media (uploaded or pulled from S3) is sent as base64 to any OpenAI-compatible multimodal endpoint (e.g. a local vLLM server), and answers are streamed back.
