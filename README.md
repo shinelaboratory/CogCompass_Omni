@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # CogCompass (omni-chat)
 
 Streamlit chat app for asking questions about video/audio. Media (uploaded or pulled from S3) is sent as base64 to any OpenAI-compatible multimodal endpoint (e.g. a local vLLM server), and answers are streamed back.
@@ -39,6 +38,5 @@ Note: the Dockerfile binds Streamlit to `127.0.0.1`; change `--server.address` t
 - `services/storage.py` – S3 listing and size-limited download
 - `preprocessing/` – ffmpeg helpers (audio/video extraction, side-by-side merge, m4a→wav). Contain hardcoded local paths; edit before use. Requires `ffmpeg`.
 - `data/` – sample session media
-=======
-# CogCompass_Omni
->>>>>>> 52adc2582935b8a247bf695495585ea717fb89ad
+
+> This is a dev branch
