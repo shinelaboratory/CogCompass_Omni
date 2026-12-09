@@ -39,6 +39,4 @@ Note: the Dockerfile binds Streamlit to `127.0.0.1`; change `--server.address` t
 - `services/storage.py` – S3 listing and size-limited download
 - `preprocessing/` – ffmpeg helpers (audio/video extraction, side-by-side merge, m4a→wav). Contain hardcoded local paths; edit before use. Requires `ffmpeg`.
 - `data/` – sample session media
-=======
-# CogCompass_Omni
->>>>>>> 52adc2582935b8a247bf695495585ea717fb89ad
+
